@@ -1,0 +1,26 @@
+{
+  "name": "tarball-witness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Identify the gap between checkout, npm archive and consumer using a local Knolo reference pack.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "replay": "node lab.mjs replay",
+    "snapshot": "node lab.mjs snapshot",
+    "verify": "node lab.mjs verify",
+    "diagnose": "node diagnose.mjs",
+    "explain": "node lab.mjs explain",
+    "unpack": "node unpack.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.7",
+    "@knolo/mcp": "0.2.4"
+  }
+}
